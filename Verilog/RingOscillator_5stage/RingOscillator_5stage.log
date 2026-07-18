@@ -1,0 +1,55 @@
+T-Spice - Tanner SPICE
+Version 2019.2
+License validated.
+Product Release ID: T-Spice Win64 2019.2.20190514.20:23:23
+Copyright (C)1988-2019 Mentor, a Siemens Business
+
+Input folder         = C:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\
+Output folder        = C:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\RingOscillator_5stage
+
+	Parsing "C:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\RingOscillator_5stage.sp"
+
+Start of RingOscillator_5stage.sp
+Loaded MOSLevel1 model library, SPICE Level 1 MOSFET
+Warning : "RingOscillator_5stage.sp" line 10 Device M1 - Source perimeter (PS) is zero
+Warning : "RingOscillator_5stage.sp" line 10 Device M1 - Drain perimeter (PD) is zero
+Warning : "RingOscillator_5stage.sp" line 11 Device M2 - Source perimeter (PS) is zero
+Warning : "RingOscillator_5stage.sp" line 11 Device M2 - Drain perimeter (PD) is zero
+Warning : "RingOscillator_5stage.sp" line 14 Device M3 - Source perimeter (PS) is zero
+Warning : "RingOscillator_5stage.sp" line 14 Device M3 - Drain perimeter (PD) is zero
+Warning : "RingOscillator_5stage.sp" line 15 Device M4 - Source perimeter (PS) is zero
+Warning : "RingOscillator_5stage.sp" line 15 Device M4 - Drain perimeter (PD) is zero
+Warning : "RingOscillator_5stage.sp" line 18 Device M5 - Source perimeter (PS) is zero
+Warning : "RingOscillator_5stage.sp" line 18 Device M5 - Drain perimeter (PD) is zero
+
+Warning : Disabling printout of duplicate warning messages.
+        : 	Use '.options maxmsg=0' to view all warnings,
+        : 	or increase maxmsg from 5 to view more messages.
+
+
+General options:
+        threads = 1
+
+ Device and node counts:
+              MOSFETs -      10
+    MOSFET geometries -       2
+      Voltage sources -       2
+   Subckt Definitions -       1
+     Subckt Instances -       0
+    Model Definitions -       2
+      Computed Models -       2
+    Independent nodes -       5
+       Boundary nodes -       3
+          Total nodes -       8
+*** 11 WARNING MESSAGES GENERATED DURING SETUP
+
+
+	Opening simulation database "C:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\RingOscillator_5stage.tsim"
+
+Setup                        0.01 seconds
+Transient Analysis           0.15 seconds
+Overhead                     0.59 seconds
+-----------------------------------------
+Total                        0.76 seconds
+
+Simulation completed	with  11 Warnings

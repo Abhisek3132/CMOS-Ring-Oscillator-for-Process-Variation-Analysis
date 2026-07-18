@@ -1,0 +1,51 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Abhisek/Desktop/Micron_RingOscillator_Project/Verilog
+vring_oscillator
+!s110 1778605267
+!i10b 1
+!s100 FOo?McLlk5JND51:JbF;X1
+I5TY<TT1=1:DPD;0aVghDR0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1778605213
+8ring_oscillator.v
+Fring_oscillator.v
+L0 3
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1778605267.000000
+!s107 ring_oscillator.v|
+!s90 -##implicit##push_minusfile_path##|D://vlog.opt|-##implicit##pop_minusfile_path##|-reportprogress|300|ring_oscillator.v|
+!i113 1
+Z3 tCvgOpt 0
+vtb_ring
+!s110 1778736590
+!i10b 1
+!s100 1;mf`bdG;4i[Bd7DeQ<8`1
+I:hdefLUQcMhFZ@b6J5Z]>2
+R1
+R0
+w1778736584
+8C:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\tb_ring.v
+FC:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\tb_ring.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1778736590.000000
+!s107 C:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\tb_ring.v|
+!s90 -##implicit##push_minusfile_path##|D://vlog.opt|-##implicit##pop_minusfile_path##|-reportprogress|300|-work|work|-stats=none|C:\Users\Abhisek\Desktop\Micron_RingOscillator_Project\Verilog\tb_ring.v|
+!i113 1
+o-work work
+R3
